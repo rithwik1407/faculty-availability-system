@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> I'm **Akula Rithwik**
+# Hi! I'm **Akula Rithwik**
 
 ### 🚀 Aspiring Software Developer | MERN & Competitive Programming Enthusiast  
 ### 🎓 B.Tech (CSE) @ VNR Vignana Jyothi Institute of Engineering and Technology | GPA: 9.10/10
