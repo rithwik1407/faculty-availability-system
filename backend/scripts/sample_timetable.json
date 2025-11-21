@@ -1,0 +1,56 @@
+[
+  {
+    "facultyId": "FACULTY_ID_1",
+    "roomId": "ROOM_ID_1",
+    "day": "Monday",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "subject": "Data Structures",
+    "batch": "CSE-B1"
+  },
+  {
+    "facultyId": "FACULTY_ID_1",
+    "roomId": "ROOM_ID_2",
+    "day": "Monday",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "subject": "Data Structures Lab",
+    "batch": "CSE-B1"
+  },
+  {
+    "facultyId": "FACULTY_ID_2",
+    "roomId": "ROOM_ID_1",
+    "day": "Tuesday",
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "subject": "DBMS",
+    "batch": "CSE-B2"
+  },
+  {
+    "facultyId": "FACULTY_ID_3",
+    "roomId": "ROOM_ID_3",
+    "day": "Wednesday",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "subject": "Digital Design",
+    "batch": "ECE-B1"
+  },
+  {
+    "facultyId": "FACULTY_ID_4",
+    "roomId": "ROOM_ID_4",
+    "day": "Thursday",
+    "startTime": "11:00",
+    "endTime": "12:30",
+    "subject": "Microprocessors Lab",
+    "batch": "ECE-B2"
+  },
+  {
+    "facultyId": "FACULTY_ID_5",
+    "roomId": "ROOM_ID_5",
+    "day": "Friday",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "subject": "Thermodynamics",
+    "batch": "ME-B1"
+  }
+]
